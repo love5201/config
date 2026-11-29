@@ -34,3 +34,4 @@
 .1lou.me
 .subtitlecat.com
 .fliphtml5.com
+.cloudflare.com

@@ -35,3 +35,4 @@
 .subtitlecat.com
 .fliphtml5.com
 .cloudflare.com
+.mem.ai

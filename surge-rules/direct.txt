@@ -43,3 +43,4 @@
 .tencent.com
 .heptabase.com
 .speech.platform.bing.com
+mirrors.aliyun.com

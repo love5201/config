@@ -36,3 +36,4 @@
 .fliphtml5.com
 .cloudflare.com
 .mem.ai
+.senzia.cc

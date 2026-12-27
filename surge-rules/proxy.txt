@@ -37,3 +37,4 @@
 .cloudflare.com
 .mem.ai
 .senzia.cc
+.ideogram.ai

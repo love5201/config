@@ -38,3 +38,4 @@
 .mem.ai
 .senzia.cc
 .ideogram.ai
+.jyes.com.tw

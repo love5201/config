@@ -39,4 +39,3 @@
 .senzia.cc
 .ideogram.ai
 .jyes.com.tw
-desktodo.com
